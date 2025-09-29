@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Auth0 Users</title>
+</head>
+<body>
+<h1>Auth0 Users</h1>
+
+<table border="1">
+    <thead>
+    <tr>
+        <th>User ID</th>
+        <th>Email</th>
+        <th>Email Verified</th>
+    </tr>
+    </thead>
+    <tbody>
+    <!-- Expects model attribute 'users' (a List<Map<...>>) from AdminUiController -->
+    <tr th:each="u : ${users}">
+        <td th:text="${u['user_id']}"></td>
+        <td th:text="${u['email']}"></td>
+        <td th:text="${u['email_verified']}"></td>
+    </tr>
+    </tbody>
+</table>
+
+</body>
+</html>
+
