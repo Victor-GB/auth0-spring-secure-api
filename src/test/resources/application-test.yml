@@ -1,0 +1,9 @@
+APP_ADMIN_USERNAME: "test-admin"
+APP_ADMIN_PASSWORD: "test-password"
+
+AUTH0_DOMAIN: "auth0.test.invalid"
+AUTH0_CLIENT_ID: "test-web-client-id"
+AUTH0_CLIENT_SECRET: "test-web-client-secret"
+
+AUTH0_MGMT_CLIENT_ID: "test-management-client-id"
+AUTH0_MGMT_CLIENT_SECRET: "test-management-client-secret"
