@@ -1,0 +1,24 @@
+{
+  "name": "Enterprise Identity Reference API",
+  "image": "mcr.microsoft.com/devcontainers/java:3-21-trixie",
+  "remoteUser": "vscode",
+  "forwardPorts": [
+    8080
+  ],
+  "portsAttributes": {
+    "8080": {
+      "label": "Spring Boot application",
+      "onAutoForward": "notify"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack",
+        "vmware.vscode-spring-boot",
+        "ms-azuretools.vscode-containers",
+        "redhat.vscode-yaml"
+      ]
+    }
+  }
+}
